@@ -1,0 +1,8 @@
+.odd{
+    border: 5px solid rgb(192, 231, 99);
+    background-color: rgb(228, 65, 187);
+    color: azure;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+}
